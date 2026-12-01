@@ -1,0 +1,21 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Node.js
+node_modules/
+client/node_modules/
+client/dist/
+client/build/
+npm-debug.log*
+
+# Environment & IDE
+.env
+.env.local
+.vscode/
+.DS_Store
+Thumbs.db

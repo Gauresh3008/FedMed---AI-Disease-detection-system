@@ -1,0 +1,114 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[margin=0.45in,top=0.3in,bottom=0.25in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{titlesec}
+
+\pagestyle{empty}
+\linespread{0.95}
+\setlength{\parindent}{0pt}
+\raggedbottom
+
+% Section style
+\titleformat{\section}{\bfseries\large\scshape}{}{0em}{}[\vspace{-6pt}\rule{\linewidth}{0.5pt}]
+\titlespacing*{\section}{0pt}{5pt}{3pt}
+
+% Compact bullet lists
+\setlist[itemize]{leftmargin=0.18in,itemsep=0.5pt,topsep=1.5pt,parsep=0pt,partopsep=0pt}
+
+\newcommand{\entry}[2]{\textbf{#1}\hfill #2\par}
+\newcommand{\subentry}[2]{\textit{#1}\hfill #2\par}
+
+\begin{document}
+\fontsize{9.6}{11.2}\selectfont
+
+% ---------- HEADER ----------
+\begin{center}
+  {\LARGE\bfseries GAURESH DANDGE}\\[3pt]
+  +91 8999337157 \,$|$\, \href{mailto:gaureshdandge@gmail.com}{gaureshdandge@gmail.com} \,$|$\,
+  \href{https://www.linkedin.com/}{LinkedIn} \,$|$\,
+  \href{https://leetcode.com/}{Leetcode} \,$|$\,
+  \href{https://github.com/}{GitHub}
+\end{center}
+
+% ---------- EDUCATION ----------
+\section{Education}
+\entry{Indian Institute of Information Technology, Bhopal}{2023 -- 2027}
+\subentry{Bachelor of Technology, Information Technology}{\textbf{CGPA:} 7.84}
+\textbf{Coursework:} Data Structures \& Algorithms, Operating Systems, Database Management Systems, Computer Networks\par
+\vspace{2pt}
+\entry{Deogiri College}{2021 -- 2023}
+\subentry{HSC Board}{74.17\%}
+\vspace{2pt}
+\entry{Podar International School}{2011 -- 2021}
+\subentry{CBSE Board}{89\%}
+
+% ---------- TECHNICAL SKILLS ----------
+\section{Technical Skills}
+\begin{itemize}
+  \item \textbf{Programming Languages:} C, C++, Python, JavaScript
+  \item \textbf{AI/ML:} scikit-learn, TensorFlow, Keras, XGBoost, pandas, NumPy, Matplotlib, Seaborn
+  \item \textbf{Frontend:} React.js, HTML, CSS, Tailwind, Bootstrap
+  \item \textbf{Backend:} Node.js, Express.js, Flask
+  \item \textbf{Database:} MongoDB, Mongoose
+  \item \textbf{Tools:} Git, GitHub, Vercel, VS Code, Postman
+  \item \textbf{Concepts:} Data Structures \& Algorithms, Object-Oriented Programming (OOPs), Machine Learning, Deep Learning, Federated Learning, Model Evaluation, Blockchain, Cryptography (AES, SHA-256)
+\end{itemize}
+
+% ---------- EXPERIENCE ----------
+\section{Experience}
+\entry{INSPIRE Technical Club}{IIIT Bhopal}
+\subentry{Researcher at INSPIRE Club}{}
+\begin{itemize}
+  \item Attended the Tech-Sphurti workshop organized by the INSPIRE club at IIT Kanpur in January 2024.
+  \item Contributed in research work and conducted sessions for technical works.
+  \item Organized club related activities in second year for college interactions.
+\end{itemize}
+
+% ---------- PROJECTS ----------
+\section{Projects}
+
+\entry{Privacy-Preserving Federated Learning for Healthcare \,$|$\, \textit{\mdseries Python, TensorFlow/Keras, Node.js, Flask, React}}{\href{https://github.com/}{GITHUB}}
+\begin{itemize}
+  \item Built a federated learning system where simulated hospital nodes train a Keras neural network locally and send only AES-encrypted model weights to a Node.js/Express aggregator, which applies Federated Averaging and returns the global model over 5 rounds.
+  \item Implemented a SHA-256 hash-chained blockchain ledger recording the participants and model hash of every global update, with a React dashboard to view the ledger.
+  \item Trained and tuned 5 classifiers (Random Forest, XGBoost, Gradient Boosting, Logistic Regression, SVM) using GridSearchCV and 5-fold cross-validation, evaluated with precision, recall, F1, AUC-ROC and confusion matrices on the Wisconsin Breast Cancer dataset.
+  \item Built a Flask prediction API and React interface for breast cancer, diabetes and cardiovascular disease with risk levels and feature importance, and a comparative study of Naive Bayes, Logistic Regression and Random Forest.
+\end{itemize}
+
+\entry{Forever E-Commerce Website (Full-Stack) \,$|$\, \textit{\mdseries React 19, Node.js, Express, MongoDB, Stripe, Razorpay}}{\href{https://github.com/}{GITHUB}}
+\begin{itemize}
+  \item Built a 3-tier e-commerce platform (Customer Storefront, Admin Dashboard, REST API) using React 19, Node.js/Express, and MongoDB Atlas with MVC architecture.
+  \item Integrated Stripe and Razorpay payment gateways with server-side payment verification and automated order status management.
+  \item Implemented JWT-based authentication with bcrypt password hashing and role-based access control middleware for user and admin routes.
+  \item Managed product image uploads via Multer + Cloudinary CDN, and built global state management using React Context API for cart sync and product filtering. Deployed on Vercel.
+\end{itemize}
+
+\entry{AirBnb Clone App (Backend) \,$|$\, \textit{\mdseries Node.js, Express, MongoDB, EJS, Tailwind CSS}}{\href{https://github.com/}{GITHUB}}
+\begin{itemize}
+  \item Built a full-stack rental platform with MVC architecture, supporting full CRUD on listings with Multer image uploads and a favourites system using Mongoose populate().
+  \item Implemented role-based auth (Guest/Host) using bcrypt.js hashing, express-session with connect-mongo, and route-guard middleware for protected endpoints.
+  \item Integrated express-validator for server-side form validation with chained rules for password strength, email normalization, and file-type filtering.
+  \item Designed SSR views with EJS partials, conditional rendering by auth state/role, responsive Tailwind CSS styling, and custom 404 error handling.
+\end{itemize}
+
+\entry{Myntra Clone App (Frontend) \,$|$\, \textit{\mdseries React, Redux Toolkit}}{\href{https://github.com/}{GITHUB}}
+\begin{itemize}
+  \item Developed a responsive React-based e-commerce frontend inspired by Myntra.
+  \item Managed global state with 3 Redux slices (items, bag, fetchStatus) enabling real-time cart operations (add/remove) and async loading state tracking with AbortController cleanup.
+  \item Implemented SPA routing using createBrowserRouter with nested layouts (\texttt{<Outlet />}), and conditional rendering to show a loading spinner during API fetch.
+  \item Integrated backend APIs to display dynamic product data.
+\end{itemize}
+
+% ---------- ACHIEVEMENTS ----------
+\section{Achievements}
+\begin{itemize}
+  \item \textbf{CodeChef:} Achieved CodeChef 3-star.
+  \item \textbf{Hackathons:} Participated in Flipkart Grid, Walmart Sparkathon, SIH, TVS Credit, Amazon ML Challenge.
+  \item \textbf{Competitions:} Achieved 2nd rank in KIMO.
+\end{itemize}
+
+\end{document}

@@ -1,0 +1,10 @@
+Disease,Model,Role,Accuracy (%),Precision (%),Recall (%),F1-Score (%),AUC-ROC (%),CV Mean (%),CV Std (%),Training Time (ms)
+Breast Cancer,Naive Bayes,Baseline,92.98,94.44,94.44,94.44,98.68,93.19,0.44,4.5
+Breast Cancer,Our Model,Proposed,98.25,98.61,98.61,98.61,99.54,98.02,1.28,8.3
+Breast Cancer,Random Forest,Superior,95.61,95.89,97.22,96.55,99.32,96.04,1.92,451.5
+Diabetes,Naive Bayes,Baseline,92.33,99.22,85.33,91.76,98.23,94.08,2.21,0.0
+Diabetes,Our Model,Proposed,96.67,99.3,94.0,96.58,98.53,97.83,0.85,10.6
+Diabetes,Random Forest,Superior,99.0,99.33,98.67,99.0,99.11,99.25,0.31,300.1
+Cardiovascular,Naive Bayes,Baseline,95.67,98.58,92.67,95.53,98.86,96.33,1.43,4.9
+Cardiovascular,Our Model,Proposed,99.33,99.33,99.33,99.33,99.99,99.58,0.37,9.1
+Cardiovascular,Random Forest,Superior,99.67,99.34,100.0,99.67,99.99,99.33,0.42,308.1
